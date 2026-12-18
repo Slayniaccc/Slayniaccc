@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Penalty shootout scoreboard. Goals 0, saves 0. No shots yet.">
+  <style>
+    .ball { animation: fly .7s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes fly { from { transform: translate(0px, 0px) scale(1.3); } to { transform: none; } }
+    .keeper { animation: dive .6s .1s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes dive { from { transform: translateX(0px); } to { transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .ball, .keeper { animation: none; } }
+  </style>
+  <rect width="1200" height="240" rx="8" fill="#16120f"/>
+  <text x="48" y="58" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="3" fill="#8a8074">PENALTY SHOOTOUT</text>
+  <text x="48" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="64" fill="#e8603f">0</text>
+  <text x="48" y="160" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="3" fill="#e2d7c5">GOALS</text>
+  <text x="190" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="64" fill="#f3ece1">0</text>
+  <text x="190" y="160" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="3" fill="#e2d7c5">SAVES</text>
+  <text x="48" y="204" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#e2d7c5">Pick a corner below. The keeper guesses.</text>
+  <g fill="none" stroke="#f3ece1" stroke-width="6" stroke-linejoin="round"><path d="M420,180 V56 H780 V180"/></g>
+  <g stroke="#f3ece1" stroke-opacity=".12" stroke-width="1.5">
+    <path d="M440,60 V180"/><path d="M472,60 V180"/><path d="M504,60 V180"/><path d="M536,60 V180"/><path d="M568,60 V180"/><path d="M600,60 V180"/><path d="M632,60 V180"/><path d="M664,60 V180"/><path d="M696,60 V180"/><path d="M728,60 V180"/><path d="M760,60 V180"/>
+    <path d="M424,84 H776"/><path d="M424,110 H776"/><path d="M424,136 H776"/><path d="M424,162 H776"/>
+  </g>
+  <path d="M380,180 H820" stroke="#f3ece1" stroke-opacity=".3" stroke-width="2"/>
+  <g class="keeper"><rect x="578" y="100" width="44" height="80" rx="4" fill="#c2331a"/><circle cx="600" cy="88" r="12" fill="#c2331a"/></g>
+  <g class="ball"><circle cx="600" cy="214" r="11" fill="#f3ece1" stroke="#16120f" stroke-width="3"/></g>
+  <text x="868" y="58" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="3" fill="#8a8074">LATEST SHOTS</text>
+  <text x="868" y="92" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8a8074">No shots yet. Be the first.</text>
+</svg>
