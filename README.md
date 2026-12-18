@@ -1,12 +1,3 @@
-<a href="https://abdirahman.tech"><img src="assets/header.svg" width="100%" alt="Abdirahman Abdikadir, number 10. Software engineer in London. Java and Spring back ends, TypeScript front ends, Computer Science at Brunel. Open to 2027 placements and summer internships. Always learning, always improving."></a>
-
-<p align="center">
-  <a href="https://abdirahman.tech"><img src="assets/btn-portfolio.svg" width="190" alt="Portfolio"></a>
-  <a href="https://abdirahman.tech/recruiter"><img src="assets/btn-recruiter.svg" width="190" alt="Recruiter view"></a>
-  <a href="https://abdirahman.tech/cv/Abdirahman_Abdikadir_CV.pdf"><img src="assets/btn-cv.svg" width="190" alt="Download CV"></a>
-  <a href="https://www.linkedin.com/in/abdirahman-abdikadir-491875402/"><img src="assets/btn-linkedin.svg" width="190" alt="LinkedIn"></a>
-</p>
-
 <img src="assets/t-toolkit.svg" height="44" alt="Toolkit">
 
 <div align="center">
@@ -48,75 +39,53 @@
 <details open>
 <summary><img src="assets/t-focus.svg" height="44" align="center" alt="Current focus"></summary>
 
-Always learning, always improving. Right now I'm going deeper on the fundamentals:
+Always learning, always improving. Right now I'm:
 
-- **System design**, self-studying how real systems are built.
-- **Algorithms and data structures**, self-study alongside my modules.
-- **Python**, developing it further, including FastAPI.
+- building [Sports Conflict Tracker](https://github.com/Slayniaccc/Sports-Conflict-Tracker) and the website for Strayline Games, our indie studio
+- teaching myself system design, one topic at a time
+- going over algorithms and data structures on my own, alongside uni
+- getting better at Python, mostly through FastAPI
 
 </details>
 
 <details open>
-<summary><img src="assets/t-building.svg" height="44" align="center" alt="Building now"></summary>
-
-| Project | What it is | Stage |
-|---|---|---|
-| **[Sports Conflict Tracker](https://github.com/Slayniaccc/Sports-Conflict-Tracker)** | Java and Spring back end for four leagues, React front end in progress | Active |
-| **Strayline Games website** | The home for our indie studio and its rogue-like, CRIMSONCARVE | Active |
-| **PairSpace** | A real-time study and code-sharing room on FastAPI and Vue 3 | Planning |
-
-</details>
-
-<details>
 <summary><img src="assets/t-projects.svg" height="44" align="center" alt="Projects"></summary>
 <br>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Slayniaccc/Sports-Conflict-Tracker"><img src="assets/sports-conflict-tracker.jpg" width="100%" alt="Sports Conflict Tracker showing a ranked list of upcoming games with conflict scores."></a>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Slayniaccc/Sports-Conflict-Tracker"><img src="assets/sports-conflict-tracker.jpg" width="100%" alt="Sports Conflict Tracker showing upcoming games ranked by conflict score."></a>
       <br><b><a href="https://github.com/Slayniaccc/Sports-Conflict-Tracker">Sports Conflict Tracker</a></b><br>
-      Syncs fixtures for four leagues from two data providers, never duplicates a record on a re-run, and scores clashing games with a plain-Java rule engine that explains its answer.
-      <br><br><code>Java 21</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code>
-      <br><br><a href="https://github.com/Slayniaccc/Sports-Conflict-Tracker">Code</a> · <a href="https://abdirahman.tech/#clash">Try the scoring</a>
+      <sub>My four teams kept clashing, so I built something to tell me which game to watch. Java, Spring Boot, PostgreSQL.</sub><br>
+      <sub><a href="https://abdirahman.tech/#clash">Try the scoring</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Slayniaccc/EyesOnTheSky"><img src="assets/eyes-on-the-sky.jpg" width="100%" alt="Eyes On The Sky: a Battle of Britain plotting table with raid markers."></a>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Slayniaccc/EyesOnTheSky"><img src="assets/eyes-on-the-sky.jpg" width="100%" alt="Eyes On The Sky: a Battle of Britain plotting table."></a>
       <br><b><a href="https://github.com/Slayniaccc/EyesOnTheSky">Eyes On The Sky</a></b><br>
-      A Battle of Britain game for Year 6 classrooms, built on my council internship. Installs like an app and runs with no signal, because school Wi-Fi can't be trusted.
-      <br><br><code>JavaScript</code> <code>Phaser 3</code> <code>PWA</code>
-      <br><br><a href="https://github.com/Slayniaccc/EyesOnTheSky">Code</a> · <a href="https://slayniaccc.github.io/EyesOnTheSky/">Play it</a>
+      <sub>A Battle of Britain game I made on my summer internship. It works offline, because school Wi-Fi is a gamble.</sub><br>
+      <sub><a href="https://slayniaccc.github.io/EyesOnTheSky/">Play it</a></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Slayniaccc/medication-management-dashboard"><img src="assets/accesscare.jpg" width="100%" alt="AccessCare dashboard showing the next dose due and today's doses to log as given or not given."></a>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Slayniaccc/medication-management-dashboard"><img src="assets/accesscare.jpg" width="100%" alt="AccessCare dashboard showing today's doses."></a>
       <br><b><a href="https://github.com/Slayniaccc/medication-management-dashboard">AccessCare</a></b><br>
-      A medication log started at Lilly's CodeForAll 2026 hackathon and rebuilt solo. Works offline, built to be fully accessible, with 240+ tests on every push.
-      <br><br><code>React 19</code> <code>TypeScript</code> <code>IndexedDB</code> <code>Vitest</code>
-      <br><br><a href="https://github.com/Slayniaccc/medication-management-dashboard">Code</a> · <a href="https://slayniaccc.github.io/medication-management-dashboard/">Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Slayniaccc/tickmap-service"><img src="assets/tickmap-service.jpg" width="100%" alt="Tickmap dashboard: a map of UK tick sightings by city and a chart of sightings per month."></a>
-      <br><b><a href="https://github.com/Slayniaccc/tickmap-service">Tickmap Service</a></b><br>
-      A Spring Boot API and dashboard that ingests, cleans and deduplicates UK tick sightings, with retries and backoff for a flaky upstream and 200 tests that never call the live API.
-      <br><br><code>Java 21</code> <code>Spring Boot</code> <code>Spring Data JPA</code> <code>Swagger</code>
-      <br><br><a href="https://github.com/Slayniaccc/tickmap-service">Code</a>
+      <sub>Started at a hackathon, then I rebuilt it on my own. Fully accessible, with 240+ tests. React, TypeScript.</sub><br>
+      <sub><a href="https://slayniaccc.github.io/medication-management-dashboard/">Live demo</a></sub>
     </td>
   </tr>
 </table>
-
-Also: [my portfolio](https://github.com/Slayniaccc/portfolio) (Next.js, three.js) · [Repo Card Generator](https://github.com/Slayniaccc/github-repo-card-generator) (React, TypeScript) · [Mastermind](https://github.com/Slayniaccc/mastermind) and [Simon Swift](https://github.com/Slayniaccc/simonswift) (Java on a SwiftBot robot)
 
 </details>
 
 <details>
 <summary><img src="assets/t-plans.svg" height="44" align="center" alt="Plans for 2027"></summary>
 
-- **Take PairSpace from plan to product:** design it properly first, then build the real-time back end in FastAPI.
-- **Launch the Strayline Games website** alongside CRIMSONCARVE's development.
-- **Put Sports Conflict Tracker live,** so anyone can use it, not just read the code.
-- **Start a placement,** and keep going deeper on system design and algorithms along the way.
+Next year I want to:
+
+- turn PairSpace from a plan into something people actually use
+- launch the Strayline Games website, and our game CRIMSONCARVE with it
+- get Sports Conflict Tracker live so anyone can try it
+- land a placement or internship
 
 </details>
 
@@ -134,13 +103,10 @@ Also: [my portfolio](https://github.com/Slayniaccc/portfolio) (Next.js, three.js
 
 <br>
 
-<img src="assets/t-play.svg" height="44" alt="Play: penalty shootout">
-
-<a href="https://abdirahman.tech/#contact"><img src="assets/penalty.svg" width="100%" alt="An animated penalty: the ball goes into the top corner as the keeper dives the other way. Links to the playable shootout on abdirahman.tech."></a>
-
 <p align="center">
-  <a href="https://abdirahman.tech/#contact"><img src="assets/btn-play.svg" width="190" alt="Take a shot on abdirahman.tech"></a>
-  <a href="https://abdirahman.tech/#clash"><img src="assets/btn-clash.svg" width="190" alt="Try the Sports Conflict Tracker on abdirahman.tech"></a>
+  Want to see more or say hi?<br>
+  <a href="https://abdirahman.tech"><b>Portfolio</b></a> ·
+  <a href="https://abdirahman.tech/cv/Abdirahman_Abdikadir_CV.pdf">CV</a> ·
+  <a href="https://www.linkedin.com/in/abdirahman-abdikadir-491875402/">LinkedIn</a> ·
+  <a href="mailto:abdirahman.kha@gmail.com">Email</a>
 </p>
-
-<p align="center"><sub>Score the penalty on my site and my email is yours. Or just use the <a href="https://abdirahman.tech/recruiter">recruiter view</a>.</sub></p>
