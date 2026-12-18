@@ -7,7 +7,43 @@
   <a href="https://www.linkedin.com/in/abdirahman-abdikadir-491875402/"><img src="assets/btn-linkedin.svg" width="190" alt="LinkedIn"></a>
 </p>
 
-<img src="assets/toolkit.svg" width="100%" alt="Toolkit. Languages: Java, TypeScript, JavaScript, SQL, Python. Back end and data: Spring Boot, PostgreSQL, Flyway, JUnit, FastAPI, REST APIs. Front end: React, Tailwind CSS, three.js, Vitest. Delivery: Git, GitHub Actions, Docker, Maven, Vercel.">
+<img src="assets/t-toolkit.svg" height="44" alt="Toolkit">
+
+<div align="center">
+
+**Languages**
+
+<img src="https://img.shields.io/badge/Java-16120f?style=for-the-badge&logo=openjdk&logoColor=e8603f" alt="Java">
+<img src="https://img.shields.io/badge/Python-16120f?style=for-the-badge&logo=python&logoColor=e8603f" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-16120f?style=for-the-badge&logo=typescript&logoColor=e8603f" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-16120f?style=for-the-badge&logo=javascript&logoColor=e8603f" alt="JavaScript">
+<img src="https://img.shields.io/badge/SQL-16120f?style=for-the-badge&logo=postgresql&logoColor=e8603f" alt="SQL">
+
+**Back end and data**
+
+<img src="https://img.shields.io/badge/Spring_Boot-16120f?style=for-the-badge&logo=springboot&logoColor=e8603f" alt="Spring Boot">
+<img src="https://img.shields.io/badge/PostgreSQL-16120f?style=for-the-badge&logo=postgresql&logoColor=e8603f" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Flyway-16120f?style=for-the-badge&logo=flyway&logoColor=e8603f" alt="Flyway">
+<img src="https://img.shields.io/badge/JUnit-16120f?style=for-the-badge&logo=junit5&logoColor=e8603f" alt="JUnit">
+<img src="https://img.shields.io/badge/FastAPI-16120f?style=for-the-badge&logo=fastapi&logoColor=e8603f" alt="FastAPI">
+<img src="https://img.shields.io/badge/Swagger-16120f?style=for-the-badge&logo=swagger&logoColor=e8603f" alt="Swagger">
+
+**Front end**
+
+<img src="https://img.shields.io/badge/React-16120f?style=for-the-badge&logo=react&logoColor=e8603f" alt="React">
+<img src="https://img.shields.io/badge/Tailwind_CSS-16120f?style=for-the-badge&logo=tailwindcss&logoColor=e8603f" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/three.js-16120f?style=for-the-badge&logo=threedotjs&logoColor=e8603f" alt="three.js">
+<img src="https://img.shields.io/badge/Vitest-16120f?style=for-the-badge&logo=vitest&logoColor=e8603f" alt="Vitest">
+
+**Delivery**
+
+<img src="https://img.shields.io/badge/Git-16120f?style=for-the-badge&logo=git&logoColor=e8603f" alt="Git">
+<img src="https://img.shields.io/badge/GitHub_Actions-16120f?style=for-the-badge&logo=githubactions&logoColor=e8603f" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Docker-16120f?style=for-the-badge&logo=docker&logoColor=e8603f" alt="Docker">
+<img src="https://img.shields.io/badge/Maven-16120f?style=for-the-badge&logo=apachemaven&logoColor=e8603f" alt="Maven">
+<img src="https://img.shields.io/badge/Vercel-16120f?style=for-the-badge&logo=vercel&logoColor=e8603f" alt="Vercel">
+
+</div>
 
 <details open>
 <summary><img src="assets/t-focus.svg" height="44" align="center" alt="Current focus"></summary>
